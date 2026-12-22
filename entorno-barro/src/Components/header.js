@@ -1,0 +1,1 @@
+//Aqui ce pode colocar todas as coisas que serão reutilizadas em todas as paginas
